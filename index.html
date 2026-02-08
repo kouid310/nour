@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>سؤال</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    direction: rtl;
+    margin-top: 80px;
+
+    /* خلفية وردية مع صورة قطط */
+    background-color: #ffc0cb;
+    background-image: url('https://i.imgur.com/O3ZQpG5.png');
+    background-repeat: repeat;
+}
+
+.box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    display: inline-block;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffb6c1;
+}
+
+#noBtn {
+    position: absolute;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+<h2>هل تحبيني نور؟ ❤️🐱</h2>
+
+<button onclick="yes()">نعم</button>
+<button id="noBtn" onmouseover="moveNo()">لا</button>
+</div>
+
+<script>
+function yes() {
+    alert("كنت عارف 😍❤️🐾");
+}
+
+function moveNo() {
+    var x = Math.random() * (window.innerWidth - 100);
+    var y = Math.random() * (window.innerHeight - 50);
+
+    document.getElementById("noBtn").style.left = x + "px";
+    document.getElementById("noBtn").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
